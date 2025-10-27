@@ -1,0 +1,41 @@
+# Xcode
+build/
+DerivedData/
+*.xcscmblueprint
+*.xccheckout
+*.xcuserstate
+*.xcuserdatad/
+*.moved-aside
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# SwiftPM
+/.build/
+/Packages/
+/Package.resolved
+
+# CocoaPods (if used)
+/Pods/
+
+# Carthage (if used)
+/Carthage/Build/
+
+# Fastlane (if used)
+/fastlane/report.xml
+/fastlane/Preview.html
+/fastlane/screenshots
+/fastlane/test_output
+
+# Temporary / OS files
+.DS_Store
+*.swp
+*.tmp
+
+# App artifacts
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Do NOT commit your local Photos or test media
+TestMedia/

@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "source": "User DOCX: NASA/GSFC-style central line table",
+    "date": "2026-08-12",
+    "generated": "2025-10-26T02:18:23.145676Z",
+    "count": 45
+  },
+  "entries": [
+    {
+      "lat": 82.275,
+      "lon": 112.486667,
+      "c2UnixMS": 1786554067100,
+      "c3UnixMS": 1786554172900,
+      "inTotality": true
+    },
+    {
+      "lat": 85.295,
+      "lon": 104.215,
+      "c2UnixMS": 1786554184600,
+      "c3UnixMS": 1786554295400,
+      "inTotality": true
+    },
+    {
+      "lat": 87.278333,
+      "lon": 81.525,
+      "c2UnixMS": 1786554302700,
+      "c3UnixMS": 1786554417300,
+      "inTotality": true
+    },
+    {
+      "lat": 87.823333,
+      "lon": 33.0,
+      "c2UnixMS": 1786554421150,
+      "c3UnixMS": 1786554538850,
+      "inTotality": true
+    },
+    {
+      "lat": 86.835,
+      "lon": -1.638333,
+      "c2UnixMS": 1786554539800,
+      "c3UnixMS": 1786554660200,
+      "inTotality": true
+    },
+    {
+      "lat": 85.403333,
+      "lon": -15.181667,
+      "c2UnixMS": 1786554658600,
+      "c3UnixMS": 1786554781400,
+      "inTotality": true
+    },
+    {
+      "lat": 83.931667,
+      "lon": -21.186667,
+      "c2UnixMS": 1786554777550,
+      "c3UnixMS": 1786554902450,
+      "inTotality": true
+    },
+    {
+      "lat": 82.495,
+      "lon": -24.271667,
+      "c2UnixMS": 1786554896600,
+      "c3UnixMS": 1786555023400,
+      "inTotality": true
+    },
+    {
+      "lat": 81.11,
+      "lon": -25.991667,
+      "c2UnixMS": 1786555015750,
+      "c3UnixMS": 1786555144250,
+      "inTotality": true
+    },
+    {
+      "lat": 79.773333,
+      "lon": -26.981667,
+      "c2UnixMS": 1786555135000,
+      "c3UnixMS": 1786555265000,
+      "inTotality": true
+    },
+    {
+      "lat": 78.483333,
+      "lon": -27.54,
+      "c2UnixMS": 1786555254300,
+      "c3UnixMS": 1786555385700,
+      "inTotality": true
+    },
+    {
+      "lat": 77.233333,
+      "lon": -27.825,
+      "c2UnixMS": 1786555373700,
+      "c3UnixMS": 1786555506300,
+      "inTotality": true
+    },
+    {
+      "lat": 76.018333,
+      "lon": -27.928333,
+      "c2UnixMS": 1786555493150,
+      "c3UnixMS": 1786555626850,
+      "inTotality": true
+    },
+    {
+      "lat": 74.836667,
+      "lon": -27.905,
+      "c2UnixMS": 1786555612700,
+      "c3UnixMS": 1786555747300,
+      "inTotality": true
+    },
+    {
+      "lat": 73.683333,
+      "lon": -27.788333,
+      "c2UnixMS": 1786555732300,
+      "c3UnixMS": 1786555867700,
+      "inTotality": true
+    },
+    {
+      "lat": 72.556667,
+      "lon": -27.603333,
+      "c2UnixMS": 1786555851900,
+      "c3UnixMS": 1786555988100,
+      "inTotality": true
+    },
+    {
+      "lat": 71.45,
+      "lon": -27.361667,
+      "c2UnixMS": 1786555971600,
+      "c3UnixMS": 1786556108400,
+      "inTotality": true
+    },
+    {
+      "lat": 70.365,
+      "lon": -27.078333,
+      "c2UnixMS": 1786556091350,
+      "c3UnixMS": 1786556228650,
+      "inTotality": true
+    },
+    {
+      "lat": 69.298333,
+      "lon": -26.76,
+      "c2UnixMS": 1786556211150,
+      "c3UnixMS": 1786556348850,
+      "inTotality": true
+    },
+    {
+      "lat": 68.246667,
+      "lon": -26.41,
+      "c2UnixMS": 1786556331050,
+      "c3UnixMS": 1786556468950,
+      "inTotality": true
+    },
+    {
+      "lat": 67.21,
+      "lon": -26.031667,
+      "c2UnixMS": 1786556450950,
+      "c3UnixMS": 1786556589050,
+      "inTotality": true
+    },
+    {
+      "lat": 66.185,
+      "lon": -25.63,
+      "c2UnixMS": 1786556570900,
+      "c3UnixMS": 1786556709100,
+      "inTotality": true
+    },
+    {
+      "lat": 65.171667,
+      "lon": -25.205,
+      "c2UnixMS": 1786556690900,
+      "c3UnixMS": 1786556829100,
+      "inTotality": true
+    },
+    {
+      "lat": 64.168333,
+      "lon": -24.756667,
+      "c2UnixMS": 1786556810950,
+      "c3UnixMS": 1786556949050,
+      "inTotality": true
+    },
+    {
+      "lat": 63.171667,
+      "lon": -24.286667,
+      "c2UnixMS": 1786556931050,
+      "c3UnixMS": 1786557068950,
+      "inTotality": true
+    },
+    {
+      "lat": 62.183333,
+      "lon": -23.793333,
+      "c2UnixMS": 1786557051200,
+      "c3UnixMS": 1786557188800,
+      "inTotality": true
+    },
+    {
+      "lat": 61.2,
+      "lon": -23.276667,
+      "c2UnixMS": 1786557171450,
+      "c3UnixMS": 1786557308550,
+      "inTotality": true
+    },
+    {
+      "lat": 60.221667,
+      "lon": -22.736667,
+      "c2UnixMS": 1786557291700,
+      "c3UnixMS": 1786557428300,
+      "inTotality": true
+    },
+    {
+      "lat": 59.245,
+      "lon": -22.17,
+      "c2UnixMS": 1786557412000,
+      "c3UnixMS": 1786557548000,
+      "inTotality": true
+    },
+    {
+      "lat": 58.271667,
+      "lon": -21.573333,
+      "c2UnixMS": 1786557532350,
+      "c3UnixMS": 1786557667650,
+      "inTotality": true
+    },
+    {
+      "lat": 57.296667,
+      "lon": -20.946667,
+      "c2UnixMS": 1786557652750,
+      "c3UnixMS": 1786557787250,
+      "inTotality": true
+    },
+    {
+      "lat": 56.321667,
+      "lon": -20.286667,
+      "c2UnixMS": 1786557773250,
+      "c3UnixMS": 1786557906750,
+      "inTotality": true
+    },
+    {
+      "lat": 55.343333,
+      "lon": -19.588333,
+      "c2UnixMS": 1786557893750,
+      "c3UnixMS": 1786558026250,
+      "inTotality": true
+    },
+    {
+      "lat": 54.361667,
+      "lon": -18.846667,
+      "c2UnixMS": 1786558014350,
+      "c3UnixMS": 1786558145650,
+      "inTotality": true
+    },
+    {
+      "lat": 53.371667,
+      "lon": -18.056667,
+      "c2UnixMS": 1786558135000,
+      "c3UnixMS": 1786558265000,
+      "inTotality": true
+    },
+    {
+      "lat": 52.371667,
+      "lon": -17.211667,
+      "c2UnixMS": 1786558255700,
+      "c3UnixMS": 1786558384300,
+      "inTotality": true
+    },
+    {
+      "lat": 51.36,
+      "lon": -16.303333,
+      "c2UnixMS": 1786558376500,
+      "c3UnixMS": 1786558503500,
+      "inTotality": true
+    },
+    {
+      "lat": 50.333333,
+      "lon": -15.316667,
+      "c2UnixMS": 1786558497400,
+      "c3UnixMS": 1786558622600,
+      "inTotality": true
+    },
+    {
+      "lat": 49.285,
+      "lon": -14.238333,
+      "c2UnixMS": 1786558618350,
+      "c3UnixMS": 1786558741650,
+      "inTotality": true
+    },
+    {
+      "lat": 48.211667,
+      "lon": -13.048333,
+      "c2UnixMS": 1786558739400,
+      "c3UnixMS": 1786558860600,
+      "inTotality": true
+    },
+    {
+      "lat": 47.101667,
+      "lon": -11.715,
+      "c2UnixMS": 1786558860600,
+      "c3UnixMS": 1786558979400,
+      "inTotality": true
+    },
+    {
+      "lat": 45.943333,
+      "lon": -10.19,
+      "c2UnixMS": 1786558981950,
+      "c3UnixMS": 1786559098050,
+      "inTotality": true
+    },
+    {
+      "lat": 44.713333,
+      "lon": -8.398333,
+      "c2UnixMS": 1786559103500,
+      "c3UnixMS": 1786559216500,
+      "inTotality": true
+    },
+    {
+      "lat": 43.371667,
+      "lon": -6.188333,
+      "c2UnixMS": 1786559225350,
+      "c3UnixMS": 1786559334650,
+      "inTotality": true
+    },
+    {
+      "lat": 41.816667,
+      "lon": -3.185,
+      "c2UnixMS": 1786559347700,
+      "c3UnixMS": 1786559452300,
+      "inTotality": true
+    }
+  ]
+}
